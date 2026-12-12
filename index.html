@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Ciclón Asunción • Defensa del Palacio</title>
+<meta property="og:title" content="Ciclón Asunción · Defensa del Palacio">
+<meta property="og:description" content="30 drones. Un ciclón desde la bahía. Defendé el Palacio de los López en primera persona.">
+<meta property="og:image" content="https://alemart87.github.io/ciclon-asuncion/portada.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#06111d">
+<meta name="description" content="Defendé el Palacio de los López de 30 drones antes de que el ciclón cruce la bahía de Asunción. FPS para móvil y PC.">
+<link rel="icon" href="./icon.svg">
+  <script type="module" crossorigin src="./assets/index-Z_rs3nZ_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BS-WIVSf.css">
+</head>
+<body>
+<main id="arena">
+<canvas id="world"></canvas><canvas id="action" aria-label="Ciclón Asunción. Hacé clic para jugar, H para ver los controles."></canvas>
+<div id="vignette"></div><div id="damage"></div>
+<div id="hands"><img src="./laser.webp" id="gun" alt="" draggable="false"></div>
+<div id="hud">
+ <header><div class="place"><img src="./py.svg" alt="Paraguay"><div>ASUNCIÓN<small>PALACIO DE LOS LÓPEZ</small></div></div>
+ <div class="kills"><i data-i="drone"></i><b id="score">00</b><span>/ 30</span> DRONES</div>
+ <button id="report" aria-label="Ayuda de Jorge Ibarra sobre la tormenta" title="Consultar a Jorge Ibarra (J)">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 4.7a9 9 0 0 1-2.6.72 4.6 4.6 0 0 0 2-2.54 9.6 9.6 0 0 1-2.94 1.1 4.61 4.61 0 0 0-7.98 3.15q0 .55.12 1.05A13.08 13.08 0 0 1 2.1 3.4a4.6 4.6 0 0 0 1.45 6.15A4.5 4.5 0 0 1 1.5 9v.06a4.62 4.62 0 0 0 3.68 4.53 5 5 0 0 1-2.06.07 4.62 4.62 0 0 0 4.3 3.2A9.3 9.3 0 0 1 1 18.65a13 13 0 0 0 7.06 2.07c8.48 0 13.12-7.03 13.12-13.12l-.02-.6A9 9 0 0 0 23 4.7Z"/></svg>
+ AYUDA <kbd>J</kbd><span id="speed"></span></button>
+ <aside id="tweet" hidden aria-label="Aviso ficticio del juego">
+ <div id="sender"><img id="avatar" alt=""><div><b id="author"></b><span id="handle"></span></div><button id="dismiss" aria-label="Cerrar aviso">×</button></div>
+ <p id="post"></p><div id="tag"><span>FICCIÓN</span> / <span id="role"></span></div><div id="expiry"></div>
+ </aside></header>
+ <div id="timer"><div class="storm"><i data-i="storm"></i><span id="phase">CICLÓN</span></div><strong id="clock">01:00</strong><div id="timebar"></div></div>
+ <nav>
+ <button id="film" title="Ver tráiler" aria-label="Ver tráiler"><i data-i="play"></i><span>TRÁILER</span></button>
+ <button id="sound" title="Silenciar" aria-label="Silenciar"><i data-i="sound"></i></button>
+ <button id="help" title="Controles (H)" aria-label="Controles"><i data-i="pad"></i></button>
+ <button id="pause" title="Pausa (Esc)" aria-label="Pausa"><i data-i="pause"></i></button>
+ </nav>
+ <div id="message" role="status"></div>
+ <div id="vitals">
+   <div class="status"><i data-i="cross"></i><b id="life">100</b><div class="meter"><span></span></div></div>
+   <div class="status"><i data-i="shield"></i><b id="armor">100</b><div class="meter"><span></span></div></div>
+ </div>
+ <button id="power" title="Pulso electromagnético (Q)" aria-label="Pulso electromagnético"><span id="hex"><i data-i="bolt"></i><b></b></span><kbd>Q</kbd></button>
+ <div id="arsenal">
+ <div class="ammo"><i data-i="gun"></i><b id="ammo">40</b><span>/</span><i data-i="infinity"></i></div>
+ <div class="weapons"><button id="laser" class="selected"><kbd>1</kbd>LÁSER</button><button id="plasma"><kbd>2</kbd>PLASMA</button></div>
+ </div>
+ <div id="enter"><i data-i="mouse"></i><span>CLIC PARA JUGAR</span></div>
+ <div id="mobile"><div id="stick"><div></div></div><button id="scope" aria-label="Mira telescópica"><i data-i="scope"></i></button><button id="fire" aria-label="Disparar"><i data-i="fire"></i></button></div>
+</div>
+<div id="loading">CARGANDO ASUNCIÓN…</div>
+</main>
+<dialog id="menu">
+<div id="panel">
+ <div class="brand"><img src="./py.svg" width="32" alt=""> CICLÓN ASUNCIÓN</div>
+ <h1 id="headline">PAUSA</h1>
+ <p id="summary"></p>
+ <section id="instructions">
+ <div class="desktopGuide"><p><kbd>W A S D</kbd> Moverte</p><p><kbd>Ratón</kbd> Apuntar</p><p><kbd>Clic izq.</kbd> Disparar</p><p><kbd>Clic der.</kbd> Mira ×3</p><p><kbd>1 / 2</kbd> Láser / plasma</p><p><kbd>Q</kbd> Pulso eléctrico</p><p><kbd>R</kbd> Recargar</p><p><kbd>Espacio</kbd> Esquivar</p></div>
+ <p class="touchGuide">Movete con la palanca y arrastrá a la derecha para apuntar. Mantené el botón grande para disparar. Tocá la mira para acercar ×3 y el rayo para lanzar un pulso.</p>
+ <p>En <b>Ayuda</b> (J), Jorge informa el viento del juego. Los avisos son ficticios.</p><p>El plasma explota en área. El pulso destruye drones cercanos y se recarga con cada baja. A cero, el ciclón acelera y tenés 20 segundos más.</p>
+ </section>
+ <button id="resume">CONTINUAR</button>
+ <div class="sub"><button id="restart">Reiniciar</button><button id="trailer">Ver tráiler</button><button id="full">Pantalla completa</button></div>
+</div>
+<div id="movie" hidden><button id="close" aria-label="Cerrar tráiler">×</button><video controls playsinline preload="none" src="./trailer.mp4"></video></div>
+</dialog>
+</body></html>
